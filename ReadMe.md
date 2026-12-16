@@ -83,7 +83,7 @@
 
 # Hi 👋 I'm Thomas Cherickal
 
-**Generative AI Consultant · AI Agent Orchestrator · Quantum Computing Explorer · Claude AI Ecosystem · Gemini AI Ecosystem · The Digital Futurist**
+**Generative AI Consultant · AI Agent Orchestrator · Claude AI Ecosystem · Gemini AI Ecosystem · The Digital Futurist**
 
 📍 Chennai, India
 
@@ -103,8 +103,6 @@
 
 - I still write about Generative AI, AI Agents, Quantum Computing, LLMs, SLMs, and other SOTA Technology as a hobby.
 
-- 500+ published articles. 10+ platforms. Since 2020.
-
 - I hold a postgraduate degree in computer science and was trained as a developer.
 
 ---
@@ -113,21 +111,11 @@
 
 ### Languages
 
-🦀 Rust — systems, inference tooling, CLI, async with Tokio — serde, rayon, crossbeam,  Candle, Burn
+Rust — systems, inference tooling, CLI, async with Tokio — serde, rayon, crossbeam,  Candle, Burn
 
-🐹 Go — cloud-native, distributed systems, high-concurrency microservices, gRPC, goroutines/channels
+Go — cloud-native, distributed systems, high-concurrency microservices, gRPC, goroutines/channels
 
-🐍 Python — Generative AI architectures, local LLM orchestration, PyTorch, Hugging Face, FastAPI
-
-🔴 Julia — Scientific machine learning (SciML), differentiable programming, distributed numerical computing
-
-🔵 C — Embedded ML runtimes, bare-metal inference engines, GGML core primitives, BLAS/LAPACK bindings
-
-🎭 Claude — Extended-context reasoning, multimodal document synthesis, tool-use and agentic function calling, 
-
-✨ Gemini — Native multimodal processing (audio/video/vision), massive 1M+ token context routing, structured outputs
-
-🖥️ LM Studio — GGUF quantization benchmarking, OpenAI-compatible local endpoints, hardware-constrained testing
+Python — Generative AI architectures, local LLM orchestration, PyTorch, Hugging Face, FastAPI
 
 ## Major Specialization
 
@@ -148,46 +136,21 @@
 - Open Weight LLMs — DeepSeek, Qwen, Gemma, Mistral, Llama, GLM, OpenCode
  
 
-### Test-Driven Development 
+### Test-Driven Development and Clean Code 
 
 - PyTest, cargo test, Go's testing package
 
 - 100% coverage as a target — with the discipline to admit when it costs more than it earns
 
-- SOLID principles, design patterns, clean architecture
+- SOLID principles, design patterns, clean architecture, clean code
 
-### Quantum Computing ⚛️
-
-- IBM Qiskit, Google Cirq, PennyLane
-
-- Quantum machine learning and variational circuits
-
-- Where quantum genuinely helps AI — and where the hype outruns the hardware
+- Every file with around 100 LOC
 
 ---
 
 ## Portfolio
 
-- 48 featured articles
-
-- 12 article highlights
-  
-- 14 highlighted repos 
-
-- 63 public repos
-  
-| Platform | Link |
-|---|---|
-| HackerNoon  | [hackernoon.com/u/thomascherickal](https://hackernoon.com/u/thomascherickal) |
-| Master Blog | [thomascherickal.com](https://thomascherickal.com) |
-| Portfolio   | [portfolio.thedigitalfuturist.com](https://portfolio.thedigitalfuturist.com) |
-| Consulting  | [thedigitalfuturist.com](https://thedigitalfuturist.com) |
-| LinkedIn    | [linkedin.com/in/thomascherickal](https://linkedin.com/in/thomascherickal) |
-| All links   | [linktr.ee/thomascherickal](https://linktr.ee/thomascherickal) |
-
-
-
-Coding Portfolio:     [portfolio.thedigitalfuturist.com](https://portfolio.thedigitalfuturist.com) 
+Coding Portfolio:     [thedigitalfuturist.com/portfolio.html](https://thedigitalfuturist.com/portolio.html) 
 
 Writing Portfolio:    [thedigitalfuturist.com/writing.html](https://thedigitalfuturist.com/writing.html)
 
@@ -203,21 +166,11 @@ Business Consulting:  [thedigitalfuturist.com](https://thedigitalfuturist.com)
 
 - Personal brand architecture, AI tool fluency, LinkedIn strategy, and a structured six-month roadmap.
 
-- 💰 **$20 USD pre-order · $40 USD after release** — priced low on purpose, so as many people as possible can afford it and benefit from it.
+- 💰 **$10 USD pre-order · $20 USD after release** — priced low on purpose, so as many people as possible can afford it and benefit from it.
 
 - 🆓 Free with an active Patreon subscription.
 
 - 👉 [patreon.com/thomascherickal](https://patreon.com/thomascherickal)
-
----
-
-## Work With Me 
-
-- 🗓️ **1-on-1 Consultations** → [topmate.io/thomascherickal](https://topmate.io/thomascherickal)
-
-- 🛒 **Digital Products & Playbooks** → [thomascherickal.gumroad.com](https://thomascherickal.gumroad.com)
-
-- 📚 **Exclusive Member Content** → [patreon.com/thomascherickal](https://patreon.com/thomascherickal)
 
 ---
 
@@ -233,4 +186,4 @@ Business Consulting:  [thedigitalfuturist.com](https://thedigitalfuturist.com)
 
 ---
 
-© 2026 Thomas Cherickal · The Digital Futurist · thomascherickal.com · thedigitalfuturist.com · Remote · Hybrid · On-Site 
+© 2026 Thomas Cherickal · The Digital Futurist · thomascherickal.com · thedigitalfuturist.com · Remote
