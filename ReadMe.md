@@ -138,9 +138,7 @@ Python — Generative AI architectures, local LLM orchestration, PyTorch, Huggin
 
 ### Test-Driven Development and Clean Code 
 
-- PyTest, cargo test, Go's testing package
-
-- 100% coverage as a target — with the discipline to admit when it costs more than it earns
+- 100% test coverage for all code including tests
 
 - SOLID principles, design patterns, clean architecture, clean code
 
