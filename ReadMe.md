@@ -40,10 +40,6 @@
   <!-- Communication & Social Links -->
   <a href="https://linkedin.com/in/thomascherickal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/thomazcherickal"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://t.me/thomascherickal"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://wa.me/919884452724"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://discord.com/users/thomascherickal"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="mailto:thomascherickal@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
   <!-- Dynamic Banner -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,12,30&height=240&section=header&text=Thomas%20Cherickal&fontSize=42&fontAlignY=35&desc=Generative%20AI%20Consulting%20%7C%20High-Performance%20Computing%20%7C%20Open-Source&descAlignY=58&descSize=18&theme=tokyonight" alt="Profile Banner" width="100%" />
@@ -148,7 +144,7 @@ Python — Generative AI architectures, local LLM orchestration, PyTorch, Huggin
 
 ## Portfolio
 
-Coding Portfolio:     [thedigitalfuturist.com/portfolio.html](https://thedigitalfuturist.com/portolio.html) 
+Coding Portfolio:     [thedigitalfuturist.com/portfolio](https://thedigitalfuturist.com/portolio) 
 
 Writing Portfolio:    [thedigitalfuturist.com/writing.html](https://thedigitalfuturist.com/writing.html)
 
