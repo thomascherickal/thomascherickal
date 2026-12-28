@@ -85,11 +85,15 @@
 
 🌐 [Profile Canonical Blog](https://thomascherickal.com) 
 
+🛄 [Coding Portfolio](https://thedigitalfuturist.com/portfolio/) 
+
 💻️ [Detailed Business Services](https://thedigitalfuturist.com)
 
 💼 [LinkedIn Profile Page](https://linkedin.com/in/thomascherickal) 
 
 ⌚️ [HackerNoon Technology Writing](https://hackernoon.com/u/thomascherickal)
+
+
 
 ---
 
