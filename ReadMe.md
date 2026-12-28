@@ -89,7 +89,7 @@
 
 🌐 [Profile Canonical Blog](https://thomascherickal.com) 
 
-💻️ [Detailed Business Services](https://thomascherickal.github.io)
+💻️ [Detailed Business Services](https://thedigitalfuturist.com)
 
 💼 [LinkedIn Profile Page](https://linkedin.com/in/thomascherickal) 
 
@@ -184,4 +184,4 @@ Business Consulting:  [thedigitalfuturist.com](https://thedigitalfuturist.com)
 
 ---
 
-© 2026 Thomas Cherickal · The Digital Futurist · thomascherickal.com · thedigitalfuturist.com · Remote
+© 2026 Thomas Cherickal · The Digital Futurist · thomascherickal.com · thomascherickal.github.io · thedigitalfuturist.com · Remote/Hybrid
