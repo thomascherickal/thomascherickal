@@ -144,7 +144,7 @@ Python — Generative AI architectures, local LLM orchestration, PyTorch, Huggin
 
 ## Portfolio
 
-Coding Portfolio:     [thedigitalfuturist.com/portfolio](https://thedigitalfuturist.com/portolio) 
+Coding Portfolio:     [https://thedigitalfuturist.com/portolio](https://thedigitalfuturist.com/portfolio/) 
 
 Writing Portfolio:    [thedigitalfuturist.com/writing.html](https://thedigitalfuturist.com/writing.html)
 
