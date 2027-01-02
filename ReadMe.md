@@ -184,4 +184,4 @@ Business Consulting:  [thedigitalfuturist.com](https://thedigitalfuturist.com)
 
 ---
 
-© 2026 Thomas Cherickal · The Digital Futurist · thomascherickal.com · thomascherickal.github.io · thedigitalfuturist.com · Remote/Hybrid
+© 2027 Thomas Cherickal · The Digital Futurist · thomascherickal.com · thomascherickal.github.io · thedigitalfuturist.com · Remote/Hybrid
